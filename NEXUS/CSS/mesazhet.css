@@ -1,0 +1,104 @@
+/* 
+   ky skedar perdoret per stilizimin e faqes mesazhet.php.
+*/
+
+body {
+    margin: 0;
+    /* heqja e hapesirave te jashtme */
+    padding: 0;
+    /* heqja e hapesirave te brendshme */
+    background-color: var(--bg-light);
+    /* ngjyra e hapur e sfondit */
+}
+
+.admin-container {
+    /* hapesira per tabele */
+    padding-top: 2rem;
+}
+
+.table-card {
+    /* pllaka ku vendoset tabela e mesazheve */
+    background: white;
+    /* sfondi i bardhe */
+    border-radius: 12px;
+    /* rrumbullakimi i qosheve */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    /* hije e lehte */
+    overflow: hidden;
+    /* fshehja e permbajtjes qe dal jashte qosheve */
+    margin-top: 2rem;
+    /* hapesira lart nga header-i */
+}
+
+table {
+    width: 100%;
+    /* gjeresia e plote */
+    border-collapse: collapse;
+    /* bashkimi i vijave ndarese */
+    margin-top: 0 !important;
+    /* heqja e hapesires lart me force */
+}
+
+th {
+    /* ngjyra dhe tekstet e kreses se tabeles */
+    background: #0f172a;
+    /* sfondi i erret */
+    color: white;
+    /* teksti i bardhe */
+    text-align: center;
+    /* qenderzimi i tekstit */
+    padding: 1.2rem 1rem;
+    /* hapesira e brendshme e qelizave */
+    font-weight: 600;
+    /* trashesia e shkrimit */
+    font-size: 0.9rem;
+    /* madhesia e shkronjave */
+}
+
+td {
+    /* qelizat e tabeles me tekst te qenderzuar */
+    padding: 1.2rem 1rem;
+    /* hapesira e qelizave */
+    border-bottom: 1px solid #f1f5f9;
+    /* vija ndarese poshte */
+    font-size: 0.9rem;
+    /* madhesia e tekstit */
+    color: #475569;
+    /* ngjyra e hiri e tekstit */
+    font-weight: 400;
+    /* trashesia normale */
+    vertical-align: middle;
+    /* rreshtimi ne mes vertikalisht */
+    text-align: center;
+    /* rreshtimi ne mes horizontalisht */
+}
+
+tr:last-child td {
+    border-bottom: none;
+    /* heqja e vijes per rreshtin e fundit */
+}
+
+.btn-delete {
+    /* butoni per te fshire mesazhet */
+    background: #ef4444;
+    color: white;
+    padding: 0.4rem 0.8rem;
+    /* hapesira brenda butonit */
+    font-size: 0.8rem;
+    /* madhesia e shkrimit */
+    text-decoration: none;
+    /* heqja e vijes poshte linkut */
+    border-radius: 6px;
+    /* rrumbullakimi i butonit */
+    font-weight: 500;
+    /* trashesia e mesme */
+    border: none;
+    /* heqja e kornizes */
+    cursor: pointer;
+    /* ndryshimi i kursit te mausit */
+}
+
+.btn-delete:hover {
+    background: #dc2626;
+    /* ngjyra me e erret kur kalon mausi */
+}

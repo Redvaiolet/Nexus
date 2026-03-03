@@ -1,0 +1,37 @@
+/* 
+   ky skedar perdoret per stilizimin e faqes login.php.
+*/
+
+body {
+    /* te dhenat e sfondit me gradient dhe qenderzimi i formes */
+    display: flex;
+    /* rradhitja fleksibel e elementeve */
+    justify-content: center;
+    /* qenderzimi horizontal ne mes */
+    align-items: center;
+    /* qenderzimi vertikal ne mes */
+    min-height: 100vh;
+    /* lartesia minimale sa i gjithe ekrani */
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--primary-dark) 100%);
+    /* ngjyra e sfondit me gradient */
+}
+
+.form-container {
+    /* kutia e formes me gjeresi te kufizuar */
+    margin: 0;
+    /* heqja e hapesirave te jashtme */
+    width: 100%;
+    /* gjeresia e plote ne ekrane te vegjel */
+    max-width: 400px;
+    /* gjeresia maksimale e kutise se formes */
+}
+
+.logo-center {
+    /* stilizimi i logos ne qender te faqes se hyrjes */
+    text-align: center;
+    /* qenderzimi i tekstit te logos */
+    margin-bottom: 2rem;
+    /* hapesira poshte logos */
+    font-size: 2rem;
+    /* madhesia e shkronjave te logos */
+}

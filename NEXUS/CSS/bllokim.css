@@ -1,0 +1,49 @@
+/* 
+   ky skedar perdoret per stilizimin e faqes bllokim.php.
+*/
+
+body {
+    /* shfaqja e karteles ne qender te faqes me lartesi maksimale */
+    display: flex;
+    /* rradhitja fleksibel e elementeve */
+    justify-content: center;
+    /* qenderzimi horizontal ne mes te faqes */
+    align-items: center;
+    /* qenderzimi vertikal ne mes te faqes */
+    min-height: 100vh;
+    /* lartesia minimale sa i gjithe ekrani */
+    background: #f8fafc;
+    /* ngjyra e hapur e sfondit */
+    font-family: 'Inter', sans-serif;
+    /* lloji i shkrimit kryesor */
+}
+
+.blocked-card {
+    /* kartela e bardhe e njoftimit per bllokim */
+    background: white;
+    /* sfondi i bardhe i karteles */
+    padding: 3rem;
+    /* hapesira e brendshme */
+    border-radius: 16px;
+    /* rrumbullakimi i qosheve */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    /* hije e lehte per efekt 3D */
+    text-align: center;
+    /* qenderzimi i tekstit brenda karteles */
+    max-width: 450px;
+    /* gjeresia maksimale e lejuar */
+    width: 90%;
+    /* gjeresia ne ekranet e vegjel */
+    border-top: 5px solid #ef4444;
+    /* vija e kuqe ne krye per paralajmerim */
+}
+
+.blocked-icon {
+    /* ikona e madhe e kuqe ne formen e nje x-i */
+    font-size: 4rem;
+    /* madhesia e shkronjes */
+    color: #ef4444;
+    /* ngjyra e kuqe */
+    margin-bottom: 1.5rem;
+    /* hapesira poshte ikonit */
+}

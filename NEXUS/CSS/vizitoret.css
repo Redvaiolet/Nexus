@@ -1,0 +1,129 @@
+/* 
+   ky skedar perdoret per stilizimin e faqes vizitoret.php (Menaxhimi i Perdoruesve).
+*/
+
+body {
+    margin: 0;
+    /* heqja e hapesirave te jashtme */
+    padding: 0;
+    /* heqja e hapesirave te brendshme */
+}
+
+header {
+    margin-top: 0 !important;
+    /* forcimi i hapesires lart ne zero */
+}
+
+.admin-container {
+    /* hapesira per permbajtjen e adminit */
+    padding-top: 2rem;
+    /* hapesira lart per te ndare Header-in nga tabela */
+}
+
+.table-card {
+    /* kartela e bardhe me hije qe mban tabelen */
+    background: white;
+    border-radius: 12px;
+    /* rrumbullakimi i kendeve */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    /* hije e lehte rreth karteles */
+    overflow: hidden;
+    /* fshehja e overflow per qoshet e rrumbullakosura */
+    margin-top: 2rem;
+    /* hapesira e jashtme lart */
+}
+
+table {
+    width: 100%;
+    /* gjeresia maksimale e tabeles */
+    border-collapse: collapse;
+    /* bashkimi i vijave ndarese */
+    margin-top: 0 !important;
+    /* heqja e margines se larte */
+}
+
+th {
+    /* kreu i tabeles me ngjyre te erret dhe tekst te bardhe */
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    /* qenderzimi i tekstit ne krena */
+    padding: 1.2rem 1rem;
+    /* mbushja e brendshme e qelizave */
+    font-weight: 600;
+    /* shkrim i trashe */
+    font-size: 0.9rem;
+    /* madhesia e tekstit */
+}
+
+td {
+    /* kutite e tabeles me vije ndarese ne fund */
+    padding: 1.2rem 1rem;
+    /* mbushja e qelizave td */
+    border-bottom: 1px solid #f1f5f9;
+    /* vija ndarese poshte cdo rreshti */
+    font-size: 0.9rem;
+    /* madhesia e shkrimit ne tabele */
+    color: #475569;
+    font-weight: 400;
+    /* trashesia normale e shkrimit */
+    vertical-align: middle;
+    /* rreshtimi ne mes vertikalisht */
+    text-align: center;
+    /* rreshtimi ne mes horizontalisht */
+}
+
+tr:last-child td {
+    border-bottom: none;
+    /* heqja e vijes per rreshtin e fundit */
+}
+
+.btn-sm {
+    /* butonat e vegjel per veprime (Bllokim/Aktivizim) */
+    padding: 0.4rem 0.8rem;
+    /* hapesira e brendshme e butonit */
+    font-size: 0.8rem;
+    /* madhesia e tekstit te butonit */
+    text-decoration: none;
+    /* heqja e vijes poshte linkut */
+    border-radius: 6px;
+    /* rrumbullakimi i butonit */
+    font-weight: 500;
+    /* shkrim pak me i trashe */
+    display: inline-block;
+    /* lejimi i hapesirave si bllok */
+    margin-right: 5px;
+    /* hapesira ne te djathte midis butonave */
+    border: none;
+    /* fshirja e kornizave te panevojshme */
+    cursor: pointer;
+    /* ndryshimi i shigjetes ne dore */
+}
+
+.btn-activate {
+    /* butoni i gjelber per aktivizimin e perdoruesit */
+    background: #22c55e;
+    color: white;
+}
+
+.btn-activate:hover {
+    background: #16a34a;
+    /* ngjyra me e erret gjate kalimit te mausit */
+}
+
+.btn-block {
+    /* butoni i kuq per bllokimin e perdoruesit */
+    background: #ef4444;
+    color: white;
+}
+
+.btn-block:hover {
+    background: #dc2626;
+    /* ngjyra e kuqe e erret ne hover */
+}
+
+.btn-delete {
+    /* butoni i kuq per fshirjen e perdoruesit */
+    background: #ef4444;
+    color: white;
+}

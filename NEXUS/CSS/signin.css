@@ -1,0 +1,37 @@
+/* 
+   ky skedar perdoret per stilizimin e faqes signin.php (Regjistrimi).
+*/
+
+body {
+    /* Qenderzimi i plote i faqes ne qender te ekranit */
+    display: flex;
+    /* rradhitja fleksibel e elementeve */
+    justify-content: center;
+    /* qenderzimi horizontal ne mes */
+    align-items: center;
+    /* qenderzimi vertikal ne mes */
+    min-height: 100vh;
+    /* lartesia minimale sa i gjithe ekrani */
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--primary-dark) 100%);
+    /* ngjyra e sfondit me gradient */
+}
+
+.form-container {
+    /* kontejneri i formes se regjistrimit */
+    margin: 0;
+    /* heqja e hapesirave te jashtme */
+    width: 100%;
+    /* gjeresia e plote ne ekrane te vegjel */
+    max-width: 400px;
+    /* gjeresia maksimale e kutise se formes */
+}
+
+.logo-center {
+    /* madhesia dhe pozicioni i logos */
+    text-align: center;
+    /* qenderzimi i tekstit te logos */
+    margin-bottom: 2rem;
+    /* hapesira poshte logos */
+    font-size: 2rem;
+    /* madhesia e shkronjave te logos */
+}
